@@ -1,0 +1,87 @@
+/* Button Styles */
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    box-shadow: var(--shadow);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+}
+
+.btn-primary {
+    background: var(--accent-blue);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--accent-blue-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 188, 212, 0.3);
+}
+
+.btn-secondary {
+    background: var(--secondary-color);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: var(--secondary-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+.btn-cancel {
+    background: var(--text-secondary);
+    color: white;
+}
+
+.btn-cancel:hover {
+    background: var(--text-primary);
+}
+
+.btn-apply {
+    background: var(--accent-blue);
+    color: white;
+}
+
+.btn-apply:hover {
+    background: var(--accent-blue-hover);
+}
+
+.button-group {
+    display: flex;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.btn .icon {
+    width: 18px;
+    height: 18px;
+    margin-right: var(--spacing-sm);
+}
+
+.btn .icon:only-child {
+    margin-right: 0;
+}
+
+@media (max-width: 768px) {
+    .button-group {
+        width: 100%;
+    }
+    
+    .btn {
+        flex: 1;
+    }
+    
+    .btn .icon {
+        width: 16px;
+        height: 16px;
+    }
+}
+

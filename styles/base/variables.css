@@ -1,0 +1,45 @@
+/* CSS Variables - будут переопределены в темах */
+:root {
+    /* Colors */
+    --primary-bg: #1a1a1a;
+    --card-bg: #2a2a2a;
+    --text-primary: #ffffff;
+    --text-secondary: #b0b0b0;
+    --border-color: #404040;
+    
+    /* Shadows */
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    --shadow-hover: 0 8px 16px rgba(0, 0, 0, 0.5);
+    
+    /* Primary colors */
+    --primary-color: #00bcd4;
+    --primary-hover: #0097a7;
+    
+    /* Secondary colors */
+    --secondary-color: #4a4a4a;
+    --secondary-hover: #606060;
+    
+    /* Accent colors */
+    --accent-blue: #00bcd4;
+    --accent-blue-hover: #0097a7;
+    --accent-blue-light: rgba(0, 188, 212, 0.2);
+    
+    /* Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    
+    /* Border radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+}
+

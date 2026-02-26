@@ -1,0 +1,19 @@
+/* Dark Theme */
+[data-theme="dark"],
+:root {
+    --primary-bg: #1a1a1a;
+    --card-bg: #2a2a2a;
+    --text-primary: #ffffff;
+    --text-secondary: #b0b0b0;
+    --border-color: #404040;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    --shadow-hover: 0 8px 16px rgba(0, 0, 0, 0.5);
+    --primary-color: #00bcd4;
+    --primary-hover: #0097a7;
+    --secondary-color: #4a4a4a;
+    --secondary-hover: #606060;
+    --accent-blue: #00bcd4;
+    --accent-blue-hover: #0097a7;
+    --accent-blue-light: rgba(0, 188, 212, 0.2);
+}
+

@@ -1,0 +1,39 @@
+/* Header Layout */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--text-primary);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+}
+
+header h1 .icon {
+    width: 32px;
+    height: 32px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 25px;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    header h1 .icon {
+        width: 28px;
+        height: 28px;
+    }
+}
+
